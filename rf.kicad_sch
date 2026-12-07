@@ -2781,6 +2781,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 48.26) (xy 170.18 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "096e518d-2468-462b-a637-cf021aff38d3")
+	)
+	(wire
+		(pts
 			(xy 222.25 49.53) (xy 224.79 49.53)
 		)
 		(stroke
@@ -2861,6 +2871,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 20.32) (xy 36.83 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4db05dd5-674d-43b7-aa3e-8626160a86b5")
+	)
+	(wire
+		(pts
 			(xy 151.13 67.31) (xy 151.13 73.66)
 		)
 		(stroke
@@ -2938,6 +2958,16 @@
 			(type default)
 		)
 		(uuid "719e4d34-85f6-45b3-a7e3-c57f81b086ab")
+	)
+	(wire
+		(pts
+			(xy 29.21 20.32) (xy 29.21 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80341371-88f7-45fc-8c9e-eeb8cf7e23fe")
 	)
 	(wire
 		(pts
@@ -3071,6 +3101,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 22.86) (xy 166.37 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdf7e5d8-ec81-48d5-9633-2fd204426bf9")
+	)
+	(wire
+		(pts
+			(xy 179.07 60.96) (xy 170.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0f76b9b-eedf-43eb-b8d2-b6b1aab49a88")
+	)
+	(wire
+		(pts
 			(xy 156.21 132.08) (xy 156.21 137.16)
 		)
 		(stroke
@@ -3168,6 +3218,16 @@
 			(type default)
 		)
 		(uuid "ebb02af9-32c7-42f3-8ae6-3cfad8f125ba")
+	)
+	(wire
+		(pts
+			(xy 179.07 35.56) (xy 170.18 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2cf638b-da03-46a1-909a-5480c5a08dbf")
 	)
 	(wire
 		(pts
@@ -3973,28 +4033,37 @@
 				)
 			)
 		)
-		(property "LCSC" "C88373" (at 0 0 0)
+		(property "LCSC" "C88373"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Hirose" (at 0 0 0)
+		(property "Manufacturer" "Hirose"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "U.FL-R-SMT-1(10)" (at 0 0 0)
+		(property "MPN" "U.FL-R-SMT-1(10)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -4014,7 +4083,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 33.02 21.59 270)
+		(at 33.02 20.32 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4022,7 +4091,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "049cf8b2-3c48-44db-b796-5b82416ca7b0")
 		(property "Reference" "C23"
 			(at 33.02 13.97 90)
@@ -4045,7 +4113,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 29.21 22.5552 0)
+			(at 29.21 21.2852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4056,7 +4124,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 21.59 0)
+			(at 33.02 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4067,7 +4135,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 33.02 21.59 0)
+			(at 33.02 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4078,7 +4146,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4089,7 +4157,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,7 +4168,7 @@
 			)
 		)
 		(property "Author" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +4179,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4122,7 +4190,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4133,7 +4201,7 @@
 			)
 		)
 		(property "Closest STD" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4144,7 +4212,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4155,7 +4223,7 @@
 			)
 		)
 		(property "Lib" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4166,7 +4234,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4177,7 +4245,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,7 +4256,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4267,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4210,7 +4278,7 @@
 			)
 		)
 		(property "Maximum Value" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4221,7 +4289,7 @@
 			)
 		)
 		(property "Mfr" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4232,7 +4300,7 @@
 			)
 		)
 		(property "Mfr. ID" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4243,7 +4311,7 @@
 			)
 		)
 		(property "Minimum Value" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4254,7 +4322,7 @@
 			)
 		)
 		(property "Mouser ID" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,7 +4333,7 @@
 			)
 		)
 		(property "Mouser Testing Part Number" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4276,7 +4344,7 @@
 			)
 		)
 		(property "Mouser Testing Price/Stock" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4287,7 +4355,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4298,7 +4366,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4309,7 +4377,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4320,7 +4388,7 @@
 			)
 		)
 		(property "Purchase-URL" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4331,7 +4399,7 @@
 			)
 		)
 		(property "Ratings" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4342,7 +4410,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4353,7 +4421,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4364,7 +4432,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4375,7 +4443,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,7 +4454,7 @@
 			)
 		)
 		(property "Tolerance" ""
-			(at 33.02 21.59 90)
+			(at 33.02 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,28 +4464,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 -1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D" (at 0 0 0)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 -1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C71629" (at 0 0 0)
+		(property "LCSC" "C71629"
+			(at 0 -1.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4898,36 +4975,48 @@
 				)
 			)
 		)
-		(property "BOM Comments" "Alt: GJM1555C1H1R3BB01D (±0.1 pF, LCSC C161309)" (at 0 0 0)
+		(property "BOM Comments" "Alt: GJM1555C1H1R3BB01D (±0.1 pF, LCSC C161309)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C88880" (at 0 0 0)
+		(property "LCSC" "C88880"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GJM1555C1H1R3WB01D" (at 0 0 0)
+		(property "MPN" "GJM1555C1H1R3WB01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5331,28 +5420,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM1555C1H470JA01D" (at 0 0 0)
+		(property "MPN" "GRM1555C1H470JA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76970" (at 0 0 0)
+		(property "LCSC" "C76970"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5372,7 +5470,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 60.96 90)
+		(at 179.07 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5383,7 +5481,7 @@
 		(fields_autoplaced yes)
 		(uuid "27eff665-4f66-4f5b-a147-ec50e91c900a")
 		(property "Reference" "#PWR033"
-			(at 176.53 60.96 0)
+			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5394,18 +5492,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 60.9599 90)
+			(at 181.61 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 60.96 0)
+			(at 179.07 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5416,7 +5514,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 60.96 0)
+			(at 179.07 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5427,7 +5525,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 60.96 0)
+			(at 179.07 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6067,28 +6165,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO" (at 0 0 0)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-07220RL" (at 0 0 0)
+		(property "MPN" "RC0402FR-07220RL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C112291" (at 0 0 0)
+		(property "LCSC" "C112291"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6108,7 +6215,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 48.26 90)
+		(at 179.07 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6119,7 +6226,7 @@
 		(fields_autoplaced yes)
 		(uuid "46d39eb8-dba9-4e21-b503-fcce59d2fb0e")
 		(property "Reference" "#PWR034"
-			(at 176.53 48.26 0)
+			(at 179.07 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6130,18 +6237,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 48.2599 90)
+			(at 181.61 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 48.26 0)
+			(at 179.07 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6152,7 +6259,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 48.26 0)
+			(at 179.07 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6163,7 +6270,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 48.26 0)
+			(at 179.07 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,36 +6911,48 @@
 				)
 			)
 		)
-		(property "BOM Comments" "DNP - tuning spare" (at 0 0 0)
+		(property "BOM Comments" "DNP - tuning spare"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76906" (at 0 0 0)
+		(property "LCSC" "C76906"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GJM1555C1H3R3BB01D" (at 0 0 0)
+		(property "MPN" "GJM1555C1H3R3BB01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6949,12 +7068,15 @@
 				)
 			)
 		)
-		(property "LCSC" "C19842466" (at 0 0 0)
+		(property "LCSC" "C19842466"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "4"
@@ -7382,28 +7504,37 @@
 				)
 			)
 		)
-		(property "LCSC" "C194437" (at 0 0 0)
+		(property "LCSC" "C194437"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TDK" (at 0 0 0)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "MLZ1608N100LT000" (at 0 0 0)
+		(property "MPN" "MLZ1608N100LT000"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7867,28 +7998,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Semtech" (at 0 0 0)
+		(property "Manufacturer" "Semtech"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "LR1121IMLTRT" (at 0 0 0)
+		(property "MPN" "LR1121IMLTRT"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C7498014" (at 0 0 0)
+		(property "LCSC" "C7498014"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "27"
@@ -8463,28 +8603,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D" (at 0 0 0)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C71629" (at 0 0 0)
+		(property "LCSC" "C71629"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8885,28 +9034,37 @@
 				)
 			)
 		)
-		(property "LCSC" "C88373" (at 0 0 0)
+		(property "LCSC" "C88373"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Hirose" (at 0 0 0)
+		(property "Manufacturer" "Hirose"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "U.FL-R-SMT-1(10)" (at 0 0 0)
+		(property "MPN" "U.FL-R-SMT-1(10)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -9387,36 +9545,48 @@
 				)
 			)
 		)
-		(property "BOM Comments" "DNP - tuning spare" (at 0 0 0)
+		(property "BOM Comments" "DNP - tuning spare"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76906" (at 0 0 0)
+		(property "LCSC" "C76906"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GJM1555C1H3R3BB01D" (at 0 0 0)
+		(property "MPN" "GJM1555C1H3R3BB01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9819,28 +9989,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM1555C1H470JA01D" (at 0 0 0)
+		(property "MPN" "GRM1555C1H470JA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76970" (at 0 0 0)
+		(property "LCSC" "C76970"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10244,28 +10423,37 @@
 				)
 			)
 		)
-		(property "LCSC" "C408158" (at 0 0 0)
+		(property "LCSC" "C408158"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "LQW15AN3N6C10D" (at 0 0 0)
+		(property "MPN" "LQW15AN3N6C10D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10669,28 +10857,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM155R71H222KA01D" (at 0 0 0)
+		(property "MPN" "GRM155R71H222KA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C77022" (at 0 0 0)
+		(property "LCSC" "C77022"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11172,28 +11369,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D" (at 0 0 0)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C71629" (at 0 0 0)
+		(property "LCSC" "C71629"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11594,36 +11800,48 @@
 				)
 			)
 		)
-		(property "BOM Comments" "0R jumper in L_0402 footprint (tuning placeholder)" (at 0 0 0)
+		(property "BOM Comments" "0R jumper in L_0402 footprint (tuning placeholder)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO" (at 0 0 0)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402JR-070RL" (at 0 0 0)
+		(property "MPN" "RC0402JR-070RL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C60485" (at 0 0 0)
+		(property "LCSC" "C60485"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12259,36 +12477,48 @@
 				)
 			)
 		)
-		(property "DigiKey" "1046-1011-1-ND" (at 0 0 0)
+		(property "DigiKey" "1046-1011-1-ND"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C470892" (at 0 0 0)
+		(property "LCSC" "C470892"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "pSemi" (at 0 0 0)
+		(property "Manufacturer" "pSemi"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "PE4259-63" (at 0 0 0)
+		(property "MPN" "PE4259-63"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "4"
@@ -12703,28 +12933,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM1555C1H100JA01D" (at 0 0 0)
+		(property "MPN" "GRM1555C1H100JA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76946" (at 0 0 0)
+		(property "LCSC" "C76946"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12744,7 +12983,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 166.37 22.86 90)
+		(at 170.18 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12755,7 +12994,7 @@
 		(fields_autoplaced yes)
 		(uuid "98743e9d-7da3-48b3-a1a0-9c2da4c52e33")
 		(property "Reference" "#PWR035"
-			(at 172.72 22.86 0)
+			(at 170.18 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12766,18 +13005,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 22.8599 90)
+			(at 172.72 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 166.37 22.86 0)
+			(at 170.18 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12788,7 +13027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 22.86 0)
+			(at 170.18 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12799,7 +13038,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.37 22.86 0)
+			(at 170.18 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13206,28 +13445,37 @@
 				)
 			)
 		)
-		(property "LCSC" "C161349" (at 0 0 0)
+		(property "LCSC" "C161349"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GJM1555C1HR70BB01D" (at 0 0 0)
+		(property "MPN" "GJM1555C1HR70BB01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13247,7 +13495,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 35.56 90)
+		(at 179.07 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13258,7 +13506,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a0db663-dc9d-4125-82d8-c0f3a5f0bcba")
 		(property "Reference" "#PWR048"
-			(at 176.53 35.56 0)
+			(at 179.07 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13269,18 +13517,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 35.5599 90)
+			(at 181.61 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 35.56 0)
+			(at 179.07 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13291,7 +13539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 35.56 0)
+			(at 179.07 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13302,7 +13550,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 35.56 0)
+			(at 179.07 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13709,28 +13957,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM1555C1H470JA01D" (at 0 0 0)
+		(property "MPN" "GRM1555C1H470JA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76970" (at 0 0 0)
+		(property "LCSC" "C76970"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14134,28 +14391,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM188R61A106ME69D" (at 0 0 0)
+		(property "MPN" "GRM188R61A106ME69D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C90053" (at 0 0 0)
+		(property "LCSC" "C90053"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14559,28 +14825,37 @@
 				)
 			)
 		)
-		(property "LCSC" "C408158" (at 0 0 0)
+		(property "LCSC" "C408158"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "LQW15AN3N6C10D" (at 0 0 0)
+		(property "MPN" "LQW15AN3N6C10D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14983,28 +15258,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GJM1555C1H1R6BB01D" (at 0 0 0)
+		(property "MPN" "GJM1555C1H1R6BB01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C161311" (at 0 0 0)
+		(property "LCSC" "C161311"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -15024,7 +15308,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 36.83 21.59 90)
+		(at 38.1 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15035,7 +15319,7 @@
 		(fields_autoplaced yes)
 		(uuid "b7f5fb0e-a847-44df-8fa0-e3a9728a8167")
 		(property "Reference" "#PWR041"
-			(at 43.18 21.59 0)
+			(at 38.1 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15046,18 +15330,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 40.64 21.5899 90)
+			(at 40.64 21.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 21.59 0)
+			(at 38.1 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15068,7 +15352,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 21.59 0)
+			(at 38.1 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15079,7 +15363,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 36.83 21.59 0)
+			(at 38.1 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15563,28 +15847,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM155R61A474KE15D" (at 0 0 0)
+		(property "MPN" "GRM155R61A474KE15D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C77003" (at 0 0 0)
+		(property "LCSC" "C77003"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -15987,36 +16280,48 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM1555C1H330GA01D" (at 0 0 0)
+		(property "MPN" "GRM1555C1H330GA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "BOM Comments" "±2% version; GRM1555C1H330JA01D is NRND" (at 0 0 0)
+		(property "BOM Comments" "±2% version; GRM1555C1H330JA01D is NRND"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C162097" (at 0 0 0)
+		(property "LCSC" "C162097"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -16494,28 +16799,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "LQW15AN47NJ00D" (at 0 0 0)
+		(property "MPN" "LQW15AN47NJ00D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C192855" (at 0 0 0)
+		(property "LCSC" "C192855"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -16918,28 +17232,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM1555C1H470JA01D" (at 0 0 0)
+		(property "MPN" "GRM1555C1H470JA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76970" (at 0 0 0)
+		(property "LCSC" "C76970"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -17343,20 +17666,26 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ECS Inc." (at 0 0 0)
+		(property "Manufacturer" "ECS Inc."
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "ECS-TXO-32CSMV-320-AN-TR" (at 0 0 0)
+		(property "MPN" "ECS-TXO-32CSMV-320-AN-TR"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -17843,28 +18172,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics" (at 0 0 0)
+		(property "Manufacturer" "Murata Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "GRM1555C1H470JA01D" (at 0 0 0)
+		(property "MPN" "GRM1555C1H470JA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C76970" (at 0 0 0)
+		(property "LCSC" "C76970"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -18024,28 +18362,37 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO" (at 0 0 0)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-07200RL" (at 0 0 0)
+		(property "MPN" "RC0402FR-07200RL"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "LCSC" "C114764" (at 0 0 0)
+		(property "LCSC" "C114764"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
