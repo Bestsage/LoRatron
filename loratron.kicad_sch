@@ -6278,6 +6278,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "603-RC0603FR-075K1L" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "cb71d955-fa42-4937-8b0f-741daad66d18")
 		)
@@ -6550,6 +6558,14 @@
 			)
 		)
 		(property "DigiKey" "1965-ESP32-S3-MINI-1U-N8CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "356-ESP32S3MINI1UN8" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7264,6 +7280,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "603-RC0603FR-0710KL" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b5d086eb-0b73-418e-a69e-b4d51b9e1f64")
 		)
@@ -7784,6 +7808,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "603-CC805KRX7R9BB104" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bb630bb7-3b03-4fac-904d-5aa7a415acbc")
 		)
@@ -8137,6 +8169,14 @@
 			)
 		)
 		(property "DigiKey" "311-470HRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "603-RC0603FR-07470RL" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8734,6 +8774,14 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "833-B5819W-TP" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "18f9fca4-8fc2-4e73-84d3-2d1aeaabd0d2")
 		)
@@ -9172,6 +9220,14 @@
 			)
 		)
 		(property "DigiKey" "497-5235-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "511-USBLC6-2SC6" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9669,7 +9725,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9680,7 +9736,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61E226ME44L"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9691,7 +9747,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C86816"
+		(property "LCSC" "C45783"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9702,7 +9758,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-10749-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-2723-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (650k stk); replaces GRM21BR61E226ME44L (low LCSC stk / DK backorder)" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL21A226MAQNNNE" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10187,7 +10259,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C116501"
+		(property "LCSC" "C221895"
 			(at -24.13 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -10209,7 +10281,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTS810SJM250SMTRLFS"
+		(property "MPN" "PTS810SJG250SMTRLFS"
 			(at -24.13 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -10220,7 +10292,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "CKN10502CT-ND" (at 0 0 0)
+		(property "DigiKey" "CKN10504CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "Drop-in PTS810 (4N vs 1.6N); replaces OOS PTS810SJM250SMTRLFS, half price ($0.34, 7.9k stk LCSC)" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "611-PTS810SJG250SMTR" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10666,6 +10754,14 @@
 			)
 		)
 		(property "DigiKey" "497-5235-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "511-USBLC6-2SC6" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11239,7 +11335,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C116501"
+		(property "LCSC" "C221895"
 			(at -20.32 7.62 0)
 			(hide yes)
 			(show_name no)
@@ -11261,7 +11357,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTS810SJM250SMTRLFS"
+		(property "MPN" "PTS810SJG250SMTRLFS"
 			(at -20.32 7.62 0)
 			(hide yes)
 			(show_name no)
@@ -11272,7 +11368,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "CKN10502CT-ND" (at 0 0 0)
+		(property "DigiKey" "CKN10504CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "Drop-in PTS810 (4N vs 1.6N); replaces OOS PTS810SJM250SMTRLFS, half price ($0.34, 7.9k stk LCSC)" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "611-PTS810SJG250SMTR" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11797,6 +11909,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "595-TLV1117LV33DCYR" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "d179c345-0553-4403-89d8-be90ac38ec32")
 		)
@@ -12312,6 +12432,14 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "833-B5819W-TP" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4f9e2eba-8a88-456d-8df0-f3399c0e28ad")
 		)
@@ -12813,6 +12941,14 @@
 			)
 		)
 		(property "DigiKey" "311-220LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "603-RC0402FR-07220RL" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13340,6 +13476,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "603-RC0603FR-0710KL" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "a23d0630-4c06-4e2b-b3c1-c48311c4b6ed")
 		)
@@ -13780,6 +13924,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "640-USB4105-GF-A" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "A5"
 			(uuid "c61f8156-2983-47bd-beaa-e9e617d87ed5")
 		)
@@ -14108,6 +14260,14 @@
 			)
 		)
 		(property "DigiKey" "160-1427-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "859-LTST-C171KRKT" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14554,6 +14714,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "187-CL21B105KBFNNNE" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "44fe8b6d-9951-4394-bb57-1a0903121f4e")
 		)
@@ -14993,6 +15161,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "603-RC0603FR-075K1L" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "a3546e47-ad42-4854-9840-be3f85e52464")
 		)
@@ -15106,6 +15282,14 @@
 			)
 		)
 		(property "DigiKey" "311-220LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "603-RC0402FR-07220RL" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15714,6 +15898,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "603-CC805KRX7R9BB104" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7e4334bd-5099-4163-8fd5-95e0b8100d21")
 		)
@@ -16227,6 +16419,14 @@
 			)
 		)
 		(property "DigiKey" "455-SM04B-SRSS-TBCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "306-SM04B-SRSS-TBLFS" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16912,6 +17112,14 @@
 			)
 		)
 		(property "DigiKey" "311-1140-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "603-CC805KRX7R9BB104" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17789,7 +17997,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at -64.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17800,7 +18008,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61E226ME44L"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at -64.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17811,7 +18019,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C86816"
+		(property "LCSC" "C45783"
 			(at -64.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17822,7 +18030,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-10749-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-2723-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (650k stk); replaces GRM21BR61E226ME44L (low LCSC stk / DK backorder)" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL21A226MAQNNNE" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18230,7 +18454,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -18241,7 +18465,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR61E226ME44L"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -18252,7 +18476,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C86816"
+		(property "LCSC" "C45783"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -18263,7 +18487,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-10749-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-2723-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (650k stk); replaces GRM21BR61E226ME44L (low LCSC stk / DK backorder)" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL21A226MAQNNNE" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)

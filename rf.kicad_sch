@@ -4074,6 +4074,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "798-U.FL-R-SMT-1-10" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ef9e5e43-681f-4ea1-b0f4-36dfbdddb1a6")
 		)
@@ -4472,7 +4480,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 -1.27 0)
 			(hide yes)
 			(show_name no)
@@ -4483,7 +4491,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 0 -1.27 0)
 			(hide yes)
 			(show_name no)
@@ -4494,7 +4502,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C71629"
+		(property "LCSC" "C1525"
 			(at 0 -1.27 0)
 			(hide yes)
 			(show_name no)
@@ -4505,7 +4513,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-3261-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-1007-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (8.2M stk); 16V X7R drop-in for GRM155R71C104KA88D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL05B104KO5NNNC" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5043,6 +5067,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-GJM1555C1H1R3WB1D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "63779103-2d03-4474-b46d-63d3c847741b")
 		)
@@ -5466,7 +5498,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76970"
+		(property "LCSC" "C1567"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5478,6 +5510,22 @@
 			)
 		)
 		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "LCSC JLCPCB Basic eq: FH 0402CG470J500NT (C1567, 528k stk); Mouser: Murata GRM1555C1H470JA01D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM1555C1H470JA1D" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6231,6 +6279,14 @@
 			)
 		)
 		(property "DigiKey" "311-220LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "603-RC0402FR-07220RL" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7003,6 +7059,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-GJM1555C1H3R3BB1D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "20ae4a7f-30dd-4743-b02f-7836c4c745a7")
 		)
@@ -7125,6 +7189,22 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "BOM Comments" "Johanson LR1121 IPD; LCSC low stock (~43 pcs), Mouser stocked" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "609-0900PC16J004201E" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "4"
@@ -7586,6 +7666,14 @@
 			)
 		)
 		(property "DigiKey" "445-6755-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "810-MLZ1608N100LT000" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8667,7 +8755,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8678,7 +8766,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8689,7 +8777,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C71629"
+		(property "LCSC" "C1525"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8700,7 +8788,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-3261-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-1007-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (8.2M stk); 16V X7R drop-in for GRM155R71C104KA88D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL05B104KO5NNNC" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9140,6 +9244,14 @@
 			)
 		)
 		(property "DigiKey" "H11891CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "798-U.FL-R-SMT-1-10" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9677,6 +9789,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-GJM1555C1H3R3BB1D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a994a089-2dc7-42ad-83c9-ed21959f7cba")
 		)
@@ -10099,7 +10219,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76970"
+		(property "LCSC" "C1567"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10111,6 +10231,22 @@
 			)
 		)
 		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "LCSC JLCPCB Basic eq: FH 0402CG470J500NT (C1567, 528k stk); Mouser: Murata GRM1555C1H470JA01D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM1555C1H470JA1D" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10560,6 +10696,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-LQW15AN3N6C10D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e527b039-62be-4a6e-b4fa-47746adfb579")
 		)
@@ -10995,6 +11139,14 @@
 			)
 		)
 		(property "DigiKey" "490-1305-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM155R71H222KA1" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11481,7 +11633,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11492,7 +11644,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11503,7 +11655,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C71629"
+		(property "LCSC" "C1525"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11514,7 +11666,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-3261-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-1007-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (8.2M stk); 16V X7R drop-in for GRM155R71C104KA88D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL05B104KO5NNNC" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11965,6 +12133,14 @@
 			)
 		)
 		(property "DigiKey" "311-0.0JRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "603-RC0402JR-070RL" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12649,6 +12825,14 @@
 				)
 			)
 		)
+		(property "Mouser Part Number" "81-4259-63" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "44619db1-139f-4e4f-9c8a-e299fd003516")
 		)
@@ -13061,7 +13245,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13072,7 +13256,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM1555C1H100JA01D"
+		(property "MPN" "CL05C100JB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13083,7 +13267,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76946"
+		(property "LCSC" "C32949"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13094,7 +13278,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-5921-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-1053-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (123k stk); 50V C0G drop-in for GRM1555C1H100JA01D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL05C100JB5NNNC" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13622,6 +13822,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-GJM1555C1HR70BB1D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "26018b2b-689e-42b6-9319-f47ac4b2b53b")
 		)
@@ -14123,7 +14331,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76970"
+		(property "LCSC" "C1567"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14135,6 +14343,22 @@
 			)
 		)
 		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "LCSC JLCPCB Basic eq: FH 0402CG470J500NT (C1567, 528k stk); Mouser: Murata GRM1555C1H470JA01D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM1555C1H470JA1D" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14543,7 +14767,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14554,7 +14778,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R61A106ME69D"
+		(property "MPN" "CL10A106KP8NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14565,7 +14789,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C90053"
+		(property "LCSC" "C19702"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14576,7 +14800,23 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-10475-1-ND" (at 0 0 0)
+		(property "DigiKey" "1276-1096-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "JLCPCB Basic (763k stk); 10V X5R drop-in for GRM188R61A106ME69D (4x cheaper)" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "187-CL10A106KP8NNNC" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15026,6 +15266,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-LQW15AN3N6C10D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "57583ee9-3b94-4036-b36e-5381f93281f0")
 		)
@@ -15460,6 +15708,22 @@
 			)
 		)
 		(property "DigiKey" "490-8088-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "RF High-Q ±0.1pF; LCSC ~140 stk, Mouser stocked" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GJM1555C1H1R6BB1D" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16064,6 +16328,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-GRM155R61A474K" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f447a0cd-8782-45da-89d6-1618d56203fe")
 		)
@@ -16509,6 +16781,14 @@
 			)
 		)
 		(property "DigiKey" "490-6232-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM1555C1H330GA1D" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17032,6 +17312,14 @@
 				(hide yes)
 			)
 		)
+		(property "Mouser Part Number" "81-LQW15AN47NJ00D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6a5737f5-a8a3-4109-93fa-a1699ed1d073")
 		)
@@ -17454,7 +17742,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76970"
+		(property "LCSC" "C1567"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -17466,6 +17754,22 @@
 			)
 		)
 		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "LCSC JLCPCB Basic eq: FH 0402CG470J500NT (C1567, 528k stk); Mouser: Murata GRM1555C1H470JA01D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM1555C1H470JA1D" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17897,6 +18201,22 @@
 			)
 		)
 		(property "DigiKey" "50-ECS-TXO-32CSMV-320-AN-TRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "Source from Mouser ($2.00, 1.7-3.465V MultiVolt, Pin 1=GND/NC); LCSC 3.3V-only alt: YXC C48888234 ($0.73) if VTCXO>=3.15V" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "520-TXO32CSMV320ANTR" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18410,7 +18730,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76970"
+		(property "LCSC" "C1567"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -18422,6 +18742,22 @@
 			)
 		)
 		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM Comments" "LCSC JLCPCB Basic eq: FH 0402CG470J500NT (C1567, 528k stk); Mouser: Murata GRM1555C1H470JA01D" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "81-GRM1555C1H470JA1D" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18620,6 +18956,14 @@
 			)
 		)
 		(property "DigiKey" "311-200LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "603-RC0402FR-07200RL" (at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
