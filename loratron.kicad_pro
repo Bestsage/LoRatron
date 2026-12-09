@@ -582,7 +582,7 @@
         "clearance": 0.2,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -592,12 +592,25 @@
       {
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.55,
+        "diff_pair_width": 0.52,
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.55,
+        "track_width": 0.52,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.52,
+        "name": "USB_DIFF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.52,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -630,11 +643,11 @@
         "pattern": "/RF/VR_PA"
       },
       {
-        "netclass": "USB",
+        "netclass": "USB_DIFF",
         "pattern": "/USB_P"
       },
       {
-        "netclass": "USB",
+        "netclass": "USB_DIFF",
         "pattern": "/USB_N"
       }
     ]

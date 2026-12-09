@@ -6270,6 +6270,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "311-5.10KHRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "cb71d955-fa42-4937-8b0f-741daad66d18")
 		)
@@ -6539,6 +6547,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "1965-ESP32-S3-MINI-1U-N8CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "36"
@@ -7240,6 +7256,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "311-10.0KHRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b5d086eb-0b73-418e-a69e-b4d51b9e1f64")
 		)
@@ -7719,7 +7743,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7730,7 +7754,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR71H104KA01L"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7741,7 +7765,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C77082"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -7750,6 +7774,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-1140-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8102,6 +8134,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-470HRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -9131,6 +9171,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "497-5235-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "e40f5ccd-e957-411f-8cc1-3e2b4bb28065")
 		)
@@ -9654,6 +9702,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-10749-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9058096c-9a96-4654-9807-a025386e7773")
 		)
@@ -10164,6 +10220,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "CKN10502CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b383fe12-b123-48c1-8b2e-389f9e27cc67")
 		)
@@ -10599,6 +10663,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "497-5235-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "4"
@@ -11200,6 +11272,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "CKN10502CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ed11fe79-ba97-483b-80df-ff989720b35d")
 		)
@@ -11707,6 +11787,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "296-28778-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "3"
@@ -12724,6 +12812,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "311-220LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "4d722d9a-8182-4b15-9fff-fb67d66f3ac9")
 		)
@@ -13236,6 +13332,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "311-10.0KHRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "a23d0630-4c06-4e2b-b3c1-c48311c4b6ed")
 		)
@@ -13668,6 +13772,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "2073-USB4105-GF-ACT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "A5"
 			(uuid "c61f8156-2983-47bd-beaa-e9e617d87ed5")
 		)
@@ -13993,6 +14105,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "160-1427-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14393,7 +14513,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at -20.32 7.62 0)
 			(hide yes)
 			(show_name no)
@@ -14404,7 +14524,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR71E105KA99L"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at -20.32 7.62 0)
 			(hide yes)
 			(show_name no)
@@ -14415,7 +14535,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C77080"
+		(property "LCSC" "C28323"
 			(at -20.32 7.62 0)
 			(hide yes)
 			(show_name no)
@@ -14424,6 +14544,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "1276-1029-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14857,6 +14985,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "311-5.10KHRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "a3546e47-ad42-4854-9840-be3f85e52464")
 		)
@@ -14967,6 +15103,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-220LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -15529,7 +15673,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "YAGEO"
 			(at -64.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15540,7 +15684,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR71H104KA01L"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at -64.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15551,7 +15695,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C77082"
+		(property "LCSC" "C49678"
 			(at -64.77 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15560,6 +15704,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-1140-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -16072,6 +16224,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "455-SM04B-SRSS-TBCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -16718,7 +16878,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -16729,7 +16889,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM21BR71H104KA01L"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -16740,7 +16900,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C77082"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -16749,6 +16909,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-1140-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -17654,6 +17822,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-10749-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b34e26db-9185-4b29-8a2e-baf212804be1")
 		)
@@ -18085,6 +18261,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-10749-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"

@@ -4066,6 +4066,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "H11891CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ef9e5e43-681f-4ea1-b0f4-36dfbdddb1a6")
 		)
@@ -4495,6 +4503,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-3261-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -5019,6 +5035,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-11196-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "63779103-2d03-4474-b46d-63d3c847741b")
 		)
@@ -5451,6 +5475,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6196,6 +6228,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-220LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -6955,6 +6995,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-8097-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "20ae4a7f-30dd-4743-b02f-7836c4c745a7")
 		)
@@ -7537,6 +7585,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "445-6755-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "50004b84-2b4d-4b70-a645-5ac8db0325b7")
 		)
@@ -8029,6 +8085,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "600-LR1121IMLTRTCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "27"
@@ -8636,6 +8700,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-3261-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "29a4b41a-a961-4f10-ab31-1f6c4fcb2791")
 		)
@@ -9065,6 +9137,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "H11891CT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -9589,6 +9669,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-8097-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a994a089-2dc7-42ad-83c9-ed21959f7cba")
 		)
@@ -10020,6 +10108,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10456,6 +10552,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-6811-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e527b039-62be-4a6e-b4fa-47746adfb579")
 		)
@@ -10888,6 +10992,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-1305-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11402,6 +11514,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-3261-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "03c8d790-c4f4-48de-8cba-824f0fac5c01")
 		)
@@ -11842,6 +11962,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-0.0JRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12966,6 +13094,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-5921-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b285b8dc-250f-4b24-9dae-b88da2c15a2e")
 		)
@@ -13476,6 +13612,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-6079-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13990,6 +14134,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ec6af474-8544-4210-8597-e17c2d9b47f7")
 		)
@@ -14422,6 +14574,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-10475-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14858,6 +15018,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-6811-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "57583ee9-3b94-4036-b36e-5381f93281f0")
 		)
@@ -15289,6 +15457,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-8088-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -15880,6 +16056,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-3264-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "f447a0cd-8782-45da-89d6-1618d56203fe")
 		)
@@ -16322,6 +16506,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "490-6232-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -16832,6 +17024,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-1154-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6a5737f5-a8a3-4109-93fa-a1699ed1d073")
 		)
@@ -17265,6 +17465,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "47f2ae6f-c0d2-40d5-812a-82b8e3200cd3")
 		)
@@ -17686,6 +17894,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "50-ECS-TXO-32CSMV-320-AN-TRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -18205,6 +18421,14 @@
 				)
 			)
 		)
+		(property "DigiKey" "490-5942-1-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "61633c4e-4be3-48d1-ab99-994250a302e1")
 		)
@@ -18393,6 +18617,14 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "DigiKey" "311-200LRCT-ND" (at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
