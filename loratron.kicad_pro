@@ -660,7 +660,7 @@
       "plot": "gerber/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "2024_C_AV_TEMPLATE.step",
+      "step": "../3D_kicad_tronstack/2024_C_AV_TEMPLATE.step",
       "svg": "",
       "vrml": ""
     },
